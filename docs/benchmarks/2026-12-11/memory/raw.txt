@@ -1,0 +1,33 @@
+goos: linux
+goarch: amd64
+pkg: github.com/rinatkh/classroom9/internal/benchmark
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkMemory/build/slice/n=128         	  505047	       129.5 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkMemory/build/slice/n=128         	  506547	       124.9 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkMemory/build/slice/n=128         	  422854	       138.9 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkMemory/build/heap/n=128          	  170073	       383.1 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkMemory/build/heap/n=128          	  158394	       359.8 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkMemory/build/heap/n=128          	  149973	       361.2 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkMemory/build/bst/n=128           	   10195	      5005 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkMemory/build/bst/n=128           	   10000	      5475 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkMemory/build/bst/n=128           	   12577	      7387 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkMemory/build/slice/n=1024        	   59974	       978.9 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkMemory/build/slice/n=1024        	   69586	       858.6 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkMemory/build/slice/n=1024        	   71755	       933.0 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkMemory/build/heap/n=1024         	   12812	      3969 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkMemory/build/heap/n=1024         	   17455	      4029 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkMemory/build/heap/n=1024         	   10000	      5890 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkMemory/build/bst/n=1024          	    1164	     89164 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkMemory/build/bst/n=1024          	    1508	     62117 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkMemory/build/bst/n=1024          	    1292	     56414 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkMemory/build/slice/n=4096        	   16191	      3668 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkMemory/build/slice/n=4096        	   17937	      3273 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkMemory/build/slice/n=4096        	   17000	      3155 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkMemory/build/heap/n=4096         	    5878	     11611 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkMemory/build/heap/n=4096         	    5122	     12964 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkMemory/build/heap/n=4096         	    4876	     12483 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkMemory/build/bst/n=4096          	     153	    508715 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkMemory/build/bst/n=4096          	     133	    376802 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkMemory/build/bst/n=4096          	     152	    380378 ns/op	   98320 B/op	    4097 allocs/op
+PASS
+ok  	github.com/rinatkh/classroom9/internal/benchmark	2.534s

@@ -1,0 +1,42 @@
+goos: linux
+goarch: amd64
+pkg: github.com/rinatkh/classroom9/internal/benchmark
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkSort/clone-sort/heap/n=100         	   51013	      1068 ns/op	     896 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/heap/n=100         	   55030	      1045 ns/op	     896 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/heap/n=100         	   58627	      1028 ns/op	     896 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=100       	   65316	       842.0 ns/op	     896 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=100       	   76480	       818.1 ns/op	     896 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=100       	   70478	       763.7 ns/op	     896 B/op	       1 allocs/op
+BenchmarkSort/sort-only/heap/n=100          	   63444	       960.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/heap/n=100          	   47144	      1239 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/heap/n=100          	   71020	      1026 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=100        	   73209	       871.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=100        	   74329	       948.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=100        	   70838	       759.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/clone-sort/heap/n=1000        	    3550	     17408 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/heap/n=1000        	    3768	     16947 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/heap/n=1000        	    3694	     16844 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=1000      	    5047	     13660 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=1000      	    5112	     12896 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=1000      	    5107	     13184 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkSort/sort-only/heap/n=1000         	    3374	     15187 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/heap/n=1000         	    4461	     14381 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/heap/n=1000         	    4084	     15164 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=1000       	    4898	     11894 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=1000       	    4894	     12272 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=1000       	    5384	     12037 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/clone-sort/heap/n=10000       	      78	    934385 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/heap/n=10000       	      97	    678308 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/heap/n=10000       	      86	    693056 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=10000     	     100	    533054 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=10000     	     112	    522535 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkSort/clone-sort/slices/n=10000     	     100	    524201 ns/op	   81920 B/op	       1 allocs/op
+BenchmarkSort/sort-only/heap/n=10000        	      84	    699445 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/heap/n=10000        	      97	    678405 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/heap/n=10000        	      92	    645720 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=10000      	     100	    504875 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=10000      	     100	    551128 ns/op	       0 B/op	       0 allocs/op
+BenchmarkSort/sort-only/slices/n=10000      	     100	    503138 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/rinatkh/classroom9/internal/benchmark	4.020s

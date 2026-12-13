@@ -1,0 +1,34 @@
+{
+  "benchtime": "50ms",
+  "command": [
+    "go",
+    "test",
+    "./internal/benchmark",
+    "-run",
+    "^$",
+    "-bench",
+    "^BenchmarkMemory$",
+    "-benchmem",
+    "-benchtime=50ms",
+    "-count=3",
+    "-cpu=1"
+  ],
+  "count": 3,
+  "cpu": "1",
+  "environment": {
+    "GOOS": "linux",
+    "GOARCH": "amd64",
+    "Package": "github.com/rinatkh/classroom9/internal/benchmark",
+    "CPU": "AMD EPYC 9V74 80-Core Processor"
+  },
+  "finished_at": "2026-12-11T12:56:31Z",
+  "go_version": "go version go1.22.12 linux/amd64",
+  "int_bytes": 8,
+  "kind": "memory",
+  "operation": "",
+  "size": 0,
+  "started_at": "2026-12-11T12:56:28Z",
+  "state": "success",
+  "view": "compact",
+  "raw_text_normalization": "Trailing whitespace and empty lines at EOF removed in classroom snapshot; metrics unchanged. Exact original stdout is in the lesson bundle benchmarks/ directory."
+}

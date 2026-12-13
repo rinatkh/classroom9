@@ -1,0 +1,24 @@
+goos: linux
+goarch: amd64
+pkg: github.com/rinatkh/classroom9/internal/benchmark
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkGraph/traverse/bfs/n=128         	   69192	       785.3 ns/op	    2168 B/op	       9 allocs/op
+BenchmarkGraph/traverse/bfs/n=128         	   71817	       792.2 ns/op	    2168 B/op	       9 allocs/op
+BenchmarkGraph/traverse/bfs/n=128         	   70722	       760.4 ns/op	    2168 B/op	       9 allocs/op
+BenchmarkGraph/traverse/dfs/n=128         	   40874	      1333 ns/op	    2168 B/op	       9 allocs/op
+BenchmarkGraph/traverse/dfs/n=128         	   41636	      1373 ns/op	    2168 B/op	       9 allocs/op
+BenchmarkGraph/traverse/dfs/n=128         	   42936	      1333 ns/op	    2168 B/op	       9 allocs/op
+BenchmarkGraph/traverse/bfs/n=1024        	    9824	      8638 ns/op	   26232 B/op	      13 allocs/op
+BenchmarkGraph/traverse/bfs/n=1024        	   10000	      7829 ns/op	   26232 B/op	      13 allocs/op
+BenchmarkGraph/traverse/bfs/n=1024        	    8120	      6166 ns/op	   26232 B/op	      13 allocs/op
+BenchmarkGraph/traverse/dfs/n=1024        	    5401	     11826 ns/op	   26232 B/op	      13 allocs/op
+BenchmarkGraph/traverse/dfs/n=1024        	    6906	     13093 ns/op	   26232 B/op	      13 allocs/op
+BenchmarkGraph/traverse/dfs/n=1024        	    5100	     12281 ns/op	   26232 B/op	      13 allocs/op
+BenchmarkGraph/traverse/bfs/n=4096        	    1674	     34373 ns/op	  132344 B/op	      17 allocs/op
+BenchmarkGraph/traverse/bfs/n=4096        	    2008	     32276 ns/op	  132344 B/op	      17 allocs/op
+BenchmarkGraph/traverse/bfs/n=4096        	    1682	     38622 ns/op	  132344 B/op	      17 allocs/op
+BenchmarkGraph/traverse/dfs/n=4096        	     946	     65944 ns/op	  132344 B/op	      17 allocs/op
+BenchmarkGraph/traverse/dfs/n=4096        	     976	     61797 ns/op	  132344 B/op	      17 allocs/op
+BenchmarkGraph/traverse/dfs/n=4096        	     942	     62914 ns/op	  132344 B/op	      17 allocs/op
+PASS
+ok  	github.com/rinatkh/classroom9/internal/benchmark	1.386s

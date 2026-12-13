@@ -1,0 +1,34 @@
+name: Classroom 9 CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+env:
+  GOTOOLCHAIN: local
+  CGO_ENABLED: '1'
+jobs:
+  ci:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.22.12'
+          cache: false
+      - run: go version
+      - run: make ci
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: classroom9-coverage-${{ github.run_id }}-${{ github.run_attempt }}
+          path: coverage.out
+          retention-days: 7
+          if-no-files-found: warn

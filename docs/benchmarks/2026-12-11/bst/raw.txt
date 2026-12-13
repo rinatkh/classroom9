@@ -1,0 +1,60 @@
+goos: linux
+goarch: amd64
+pkg: github.com/rinatkh/classroom9/internal/benchmark
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkBST/build/random/n=128         	   12247	      5010 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkBST/build/random/n=128         	   12026	      5099 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkBST/build/random/n=128         	   12246	      5065 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkBST/build/chain/n=128          	    3768	     15799 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkBST/build/chain/n=128          	    3847	     16328 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkBST/build/chain/n=128          	    3670	     17965 ns/op	    3088 B/op	     129 allocs/op
+BenchmarkBST/lookup-missing/random/n=128         	12415707	         4.939 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/random/n=128         	12973586	         5.051 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/random/n=128         	12023754	         5.038 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=128          	  397851	       169.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=128          	  393985	       170.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=128          	  303120	       168.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=128         	 8717942	         8.272 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=128         	 6497816	         8.555 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=128         	 8323797	         7.316 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=128         	 1341930	        47.31 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=128         	 1205758	        68.53 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=128         	 1000000	        50.80 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/build/random/n=1024                 	    1107	     58014 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkBST/build/random/n=1024                 	    1076	     54781 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkBST/build/random/n=1024                 	    1356	     52208 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkBST/build/chain/n=1024                  	      74	    901626 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkBST/build/chain/n=1024                  	      70	    943346 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkBST/build/chain/n=1024                  	      68	    951858 ns/op	   24592 B/op	    1025 allocs/op
+BenchmarkBST/lookup-missing/random/n=1024        	 8414725	         7.109 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/random/n=1024        	 9325912	         7.010 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/random/n=1024        	 8693121	         6.667 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=1024         	   42754	      1386 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=1024         	   41774	      1394 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=1024         	   42073	      1362 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=1024        	 7107044	         8.570 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=1024        	 7334336	         8.553 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=1024        	 7199356	         8.527 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=1024        	  186081	       314.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=1024        	  199914	       319.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=1024        	  205478	       363.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/build/random/n=4096                 	     146	    449360 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkBST/build/random/n=4096                 	     157	    416783 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkBST/build/random/n=4096                 	     100	    737254 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkBST/build/chain/n=4096                  	       4	  13515487 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkBST/build/chain/n=4096                  	       4	  13493707 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkBST/build/chain/n=4096                  	       4	  12791111 ns/op	   98320 B/op	    4097 allocs/op
+BenchmarkBST/lookup-missing/random/n=4096        	 7603086	         7.535 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/random/n=4096        	 7400142	         7.949 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/random/n=4096        	 7488073	         7.911 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=4096         	   10000	      5814 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=4096         	   10000	      5224 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/chain/n=4096         	   10000	      5226 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=4096        	 6416679	         9.519 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=4096        	 6324795	        10.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/binary/n=4096        	 6383744	        10.82 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=4096        	   48703	      1197 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=4096        	   50402	      1239 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBST/lookup-missing/linear/n=4096        	   47473	      1209 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/rinatkh/classroom9/internal/benchmark	4.222s

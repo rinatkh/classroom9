@@ -1,0 +1,13 @@
+goos,goarch,pkg,cpu,gomaxprocs,benchmark,operation,implementation,dimension,size,repeats,median_ns_per_op,mean_ns_per_op,min_ns_per_op,max_ns_per_op,median_B_per_op,mean_B_per_op,median_allocs_per_op,mean_allocs_per_op
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,clone-sort,heap,n,100,3,1045,1047,1028,1068,896,896,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,clone-sort,slices,n,100,3,818.1,807.9333333333333,763.7,842,896,896,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,sort-only,heap,n,100,3,1026,1075.0333333333333,960.1,1239,0,0,0,0
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,sort-only,slices,n,100,3,871.7,859.8666666666667,759.4,948.5,0,0,0,0
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,clone-sort,heap,n,1000,3,16947,17066.333333333332,16844,17408,8192,8192,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,clone-sort,slices,n,1000,3,13184,13246.666666666666,12896,13660,8192,8192,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,sort-only,heap,n,1000,3,15164,14910.666666666666,14381,15187,0,0,0,0
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,sort-only,slices,n,1000,3,12037,12067.666666666666,11894,12272,0,0,0,0
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,clone-sort,heap,n,10000,3,693056,768583,678308,934385,81920,81920,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,clone-sort,slices,n,10000,3,524201,526596.6666666666,522535,533054,81920,81920,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,sort-only,heap,n,10000,3,678405,674523.3333333334,645720,699445,0,0,0,0
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkSort,sort-only,slices,n,10000,3,504875,519713.6666666667,503138,551128,0,0,0,0

@@ -1,0 +1,10 @@
+goos,goarch,pkg,cpu,gomaxprocs,benchmark,operation,implementation,dimension,size,repeats,median_ns_per_op,mean_ns_per_op,min_ns_per_op,max_ns_per_op,median_B_per_op,mean_B_per_op,median_allocs_per_op,mean_allocs_per_op
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,bst,n,128,3,5475,5955.666666666667,5005,7387,3088,3088,129,129
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,heap,n,128,3,361.2,368.03333333333336,359.8,383.1,1048,1048,2,2
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,slice,n,128,3,129.5,131.1,124.9,138.9,1024,1024,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,bst,n,1024,3,62117,69231.66666666667,56414,89164,24592,24592,1025,1025
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,heap,n,1024,3,4029,4629.333333333333,3969,5890,8216,8216,2,2
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,slice,n,1024,3,933,923.5,858.6,978.9,8192,8192,1,1
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,bst,n,4096,3,380378,421965,376802,508715,98320,98320,4097,4097
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,heap,n,4096,3,12483,12352.666666666666,11611,12964,32792,32792,2,2
+linux,amd64,github.com/rinatkh/classroom9/internal/benchmark,AMD EPYC 9V74 80-Core Processor,1,BenchmarkMemory,build,slice,n,4096,3,3273,3365.3333333333335,3155,3668,32768,32768,1,1

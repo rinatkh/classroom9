@@ -1,0 +1,69 @@
+goos: linux
+goarch: amd64
+pkg: github.com/rinatkh/classroom9/internal/benchmark
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkHeap/build/heapify/n=128         	  172168	       348.9 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/build/heapify/n=128         	  166209	       352.4 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/build/heapify/n=128         	  175576	       343.5 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/build/push/n=128            	   66252	       797.9 ns/op	    2064 B/op	       9 allocs/op
+BenchmarkHeap/build/push/n=128            	   65479	       798.2 ns/op	    2064 B/op	       9 allocs/op
+BenchmarkHeap/build/push/n=128            	   64809	       789.3 ns/op	    2064 B/op	       9 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=128 	  145568	       361.3 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=128 	  165652	       367.5 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=128 	  167118	       361.0 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/push/n=128    	   35798	      1518 ns/op	    2064 B/op	       9 allocs/op
+BenchmarkHeap/build-reverse/push/n=128    	   38451	      1626 ns/op	    2064 B/op	       9 allocs/op
+BenchmarkHeap/build-reverse/push/n=128    	   38692	      1464 ns/op	    2064 B/op	       9 allocs/op
+BenchmarkHeap/drain/heap/n=128            	   28948	      1901 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/drain/heap/n=128            	   28330	      1911 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/drain/heap/n=128            	   28790	      1899 ns/op	    1048 B/op	       2 allocs/op
+BenchmarkHeap/drain/linear/n=128          	   10000	      5742 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkHeap/drain/linear/n=128          	   10000	      6343 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkHeap/drain/linear/n=128          	   10000	      6007 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=128          	   47829	      1136 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=128          	   50953	      1301 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=128          	   52324	      1096 ns/op	    1024 B/op	       1 allocs/op
+BenchmarkHeap/build/heapify/n=1024        	   20265	      2868 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/build/heapify/n=1024        	   19993	      2946 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/build/heapify/n=1024        	   20247	      2730 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/build/push/n=1024           	    9907	      5621 ns/op	   25232 B/op	      13 allocs/op
+BenchmarkHeap/build/push/n=1024           	   10000	      5787 ns/op	   25232 B/op	      13 allocs/op
+BenchmarkHeap/build/push/n=1024           	   10000	      5705 ns/op	   25232 B/op	      13 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=1024         	   21181	      2746 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=1024         	   22690	      2735 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=1024         	   20102	      3000 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/push/n=1024            	    3490	     16433 ns/op	   25232 B/op	      13 allocs/op
+BenchmarkHeap/build-reverse/push/n=1024            	    3510	     16541 ns/op	   25232 B/op	      13 allocs/op
+BenchmarkHeap/build-reverse/push/n=1024            	    3796	     17097 ns/op	   25232 B/op	      13 allocs/op
+BenchmarkHeap/drain/heap/n=1024                    	    2439	     22795 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/drain/heap/n=1024                    	    3050	     21518 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/drain/heap/n=1024                    	    2732	     20171 ns/op	    8216 B/op	       2 allocs/op
+BenchmarkHeap/drain/linear/n=1024                  	     170	    343754 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHeap/drain/linear/n=1024                  	     170	    356050 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHeap/drain/linear/n=1024                  	     142	    355227 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=1024                  	    3662	     16377 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=1024                  	    4165	     14904 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=1024                  	    4233	     16033 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkHeap/build/heapify/n=4096                 	    4357	     14605 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/build/heapify/n=4096                 	    5643	     10483 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/build/heapify/n=4096                 	    5962	     11429 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/build/push/n=4096                    	    2152	     24007 ns/op	  128272 B/op	      17 allocs/op
+BenchmarkHeap/build/push/n=4096                    	    2626	     25615 ns/op	  128272 B/op	      17 allocs/op
+BenchmarkHeap/build/push/n=4096                    	    2558	     21375 ns/op	  128272 B/op	      17 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=4096         	    6021	     10055 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=4096         	    6078	      9943 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/heapify/n=4096         	    6054	      9645 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/build-reverse/push/n=4096            	     786	     79250 ns/op	  128272 B/op	      17 allocs/op
+BenchmarkHeap/build-reverse/push/n=4096            	     672	     80155 ns/op	  128272 B/op	      17 allocs/op
+BenchmarkHeap/build-reverse/push/n=4096            	     712	     82241 ns/op	  128272 B/op	      17 allocs/op
+BenchmarkHeap/drain/heap/n=4096                    	     324	    190388 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/drain/heap/n=4096                    	     331	    206373 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/drain/heap/n=4096                    	     316	    242205 ns/op	   32792 B/op	       2 allocs/op
+BenchmarkHeap/drain/linear/n=4096                  	      10	   5158137 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkHeap/drain/linear/n=4096                  	      10	   5318290 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkHeap/drain/linear/n=4096                  	       9	   6250076 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=4096                  	     780	     72142 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=4096                  	     774	     65539 ns/op	   32768 B/op	       1 allocs/op
+BenchmarkHeap/drain/sorted/n=4096                  	     789	     67319 ns/op	   32768 B/op	       1 allocs/op
+PASS
+ok  	github.com/rinatkh/classroom9/internal/benchmark	4.972s
