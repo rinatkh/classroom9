@@ -27,6 +27,16 @@ func TestCommands(t *testing.T) {
 		{"graph-unreachable", []string{"05_graph"}, "path-0-5 found=false"},
 		{"trace-json", []string{"06_visualizations"}, `"ID": "push"`},
 		{"trace-html", []string{"06_visualizations", "-html"}, "<html lang=\"ru\">"},
+		{"trace-list", []string{"06_visualizations", "-list"}, "push: Heap Push(0): один уровень за шаг (4 кадров)"},
+		{"top-k-values", []string{"07_heap_topk"}, "top-3=[9 5 5] ok=true input=[3 1 5 5 2 9]"},
+		{"top-k-invalid", []string{"07_heap_topk"}, "invalid-k ok=false result-is-nil=true"},
+		{"delete-three-cases", []string{"08_bst_delete"}, "delete-8=true inorder=[6 9 10 14] len=4"},
+		{"delete-missing", []string{"08_bst_delete"}, "delete-999=false inorder=[6 9 10 14] len=4"},
+		{"postorder", []string{"09_postorder"}, "postorder=[1 6 3 9 14 10 8]"},
+		{"components", []string{"10_components"}, "components=[[0 1 2] [3 4] [5] [6]] count=4"},
+		{"components-directed", []string{"10_components"}, "directed-rejected=true"},
+		{"dfs-stack", []string{"11_dfs_stack"}, "iterative=[0 1 3 2 4]"},
+		{"dfs-matches-recursion", []string{"11_dfs_stack"}, "same-order=true"},
 	}
 	for _, tc := range cases {
 		t.Run(tc.name, func(t *testing.T) {
@@ -40,5 +50,16 @@ func TestCommands(t *testing.T) {
 				t.Fatalf("%v\n%s\nwant %q", err, out, tc.contains)
 			}
 		})
+	}
+}
+
+func TestVisualizationModesAreExclusive(t *testing.T) {
+	ctx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
+	defer cancel()
+	cmd := exec.CommandContext(ctx, "go", "run", "./cmd/06_visualizations", "-html", "-list")
+	cmd.Dir = "../.."
+	out, err := cmd.CombinedOutput()
+	if err == nil || !strings.Contains(string(out), "выберите один режим") {
+		t.Fatalf("err=%v output=%s", err, out)
 	}
 }

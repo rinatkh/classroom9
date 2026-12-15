@@ -8,6 +8,9 @@ import (
 	"strings"
 )
 
+// Frame — снимок конкретного примера, не ещё одна реализация алгоритма.
+// Values задаёт узлы/массив, Active — подсвеченные индексы, HeapSize — исключающую
+// границу активного heap. У графа Order — посещённые, Frontier — FIFO или стек DFS.
 type Frame struct {
 	Title                   string
 	Values                  []int
@@ -15,12 +18,16 @@ type Frame struct {
 	HeapSize                int
 	Note                    string
 }
+
+// Scene объединяет шаги одной демонстрации. Edges содержит пары индексов Values.
 type Scene struct {
 	ID, Title, Kind string
 	Edges           [][2]int
 	Frames          []Frame
 }
 
+// Scenes возвращает шесть небольших сценариев с пояснениями.
+// Их финалы сверяют тесты с реальными heap, BST и Graph; вычисления лежат в тех пакетах.
 func Scenes() []Scene {
 	return []Scene{
 		{ID: "push", Title: "Heap Push(0): один уровень за шаг", Kind: "heap", Frames: []Frame{
@@ -66,6 +73,9 @@ func Scenes() []Scene {
 //go:embed viewer.html
 var viewer string
 
+// HTML встраивает JSON снимков в автономный просмотрщик, который работает без сети.
+// encoding/json экранирует символы HTML в строках; шаблон заменяется ровно в одном месте.
+// Подготовка и сериализация сцен не должны попадать в benchmark алгоритмов.
 func HTML() ([]byte, error) {
 	data, err := json.Marshal(Scenes())
 	if err != nil {

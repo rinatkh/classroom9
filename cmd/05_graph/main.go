@@ -2,10 +2,13 @@ package main
 
 import (
 	"fmt"
+
 	"github.com/rinatkh/classroom9/internal/graph"
 )
 
+// В одном примере есть цикл, общий путь к 3 и недостижимая вершина 5.
 func main() {
+	// false задаёт неориентированный граф: каждое обычное ребро записывается в обе стороны.
 	g, err := graph.New(6, false)
 	if err != nil {
 		panic(err)
@@ -15,6 +18,7 @@ func main() {
 			panic(err)
 		}
 	}
+	// Порядок соседей задаётся AddEdge; seen предотвращает повторный обход цикла.
 	bfs, err := g.BFS(0)
 	if err != nil {
 		panic(err)
@@ -23,6 +27,7 @@ func main() {
 	if err != nil {
 		panic(err)
 	}
+	// ok отвечает за достижимость, err — за корректность номеров вершин.
 	path, ok, err := g.ShortestPath(0, 4)
 	if err != nil {
 		panic(err)

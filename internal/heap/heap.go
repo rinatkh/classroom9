@@ -10,12 +10,17 @@ type Min struct{ values []int }
 // New копирует вход и восстанавливает инвариант снизу вверх за O(n).
 // Вход не меняется. Суммарная память копии O(n), стек просеивания O(1).
 func New(values []int) *Min {
+	// Внешний слайс не становится хранилищем: его последующее изменение безопасно.
 	h := &Min{values: append([]int(nil), values...)}
+	// Индексы от len/2 до конца — листья. Последний родитель имеет индекс len/2-1.
 	for i := len(h.values)/2 - 1; i >= 0; i-- {
+		// Дети уже heap: движемся от последнего родителя к корню, а не наоборот.
 		h.siftDown(i)
 	}
 	return h
 }
+
+// Len возвращает число занятых элементов за O(1); capacity массива может быть больше.
 func (h *Min) Len() int { return len(h.values) }
 
 // Peek читает минимум за O(1). false обозначает пустоту, поэтому 0 допустим.
@@ -33,13 +38,16 @@ func (h *Min) Values() []int { return append([]int(nil), h.values...) }
 // Сравнения O(log n) в худшем случае. append при росте массива может скопировать
 // O(n) чисел; O(log n) для динамической структуры относится к серии операций.
 func (h *Min) Push(value int) {
+	// Сначала сохраняем полную форму дерева: новый лист идёт в конец массива.
 	h.values = append(h.values, value)
 	for i := h.Len() - 1; i > 0; {
+		// Только i>0: у корня нет родителя. После обмена нарушиться может один путь.
 		parent := (i - 1) / 2
 		if h.values[parent] <= h.values[i] {
 			break
 		}
 		h.values[parent], h.values[i] = h.values[i], h.values[parent]
+		// Индекс строго уменьшается; сравнение либо закончит цикл, либо приблизит к 0.
 		i = parent
 	}
 }
@@ -50,9 +58,11 @@ func (h *Min) Pop() (int, bool) {
 	if h.Len() == 0 {
 		return 0, false
 	}
+	// Ответ сохраняем ДО перестановки. У одного элемента last тоже равен 0.
 	value := h.values[0]
 	last := h.Len() - 1
 	h.values[0] = h.values[last]
+	// Очистка слота не уменьшает capacity. Для ссылочного типа здесь нужен zero value.
 	h.values[last] = 0
 	h.values = h.values[:last]
 	if h.Len() > 0 {
@@ -66,14 +76,17 @@ func (h *Min) Pop() (int, bool) {
 func (h *Min) siftDown(i int) {
 	n := h.Len()
 	for i < n/2 {
+		// Сначала левый ребёнок; правый учитываем только если он существует.
 		child := 2*i + 1
 		if child+1 < n && h.values[child+1] < h.values[child] {
 			child++
 		}
+		// child — меньший из детей. Если родитель не больше него, оба ребра корректны.
 		if h.values[i] <= h.values[child] {
 			break
 		}
 		h.values[i], h.values[child] = h.values[child], h.values[i]
+		// Продолжаем по одному дочернему пути: остальные поддеревья не менялись.
 		i = child
 	}
 }

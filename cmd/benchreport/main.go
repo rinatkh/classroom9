@@ -38,7 +38,7 @@ func run(ctx context.Context, args []string, stdout, stderr io.Writer) error {
 	flags := flag.NewFlagSet("benchreport", flag.ContinueOnError)
 	flags.SetOutput(stderr)
 	kind := flags.String("kind", "heap", "heap, sort, bst, graph, memory")
-	n := flags.Int("size", 0, "один n/chunks/cap; 0 — вся матрица")
+	n := flags.Int("size", 0, "один n; 0 — все размеры этой группы")
 	scenario := flags.String("op", "", "одна операция группы; пусто — все")
 	benchTime := flags.String("benchtime", "100ms", "время подзадачи или число вызовов, например 1x")
 	count := flags.Int("count", 3, "число прогонов; при -input 0 отключает проверку количества")

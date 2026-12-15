@@ -1,37 +1,43 @@
 # Классная работа 9 — Heap, деревья и графы
 
-Завершаем алгоритмический блок занятий 7–9. Используем слайс (срез), указатели, стек/FIFO из занятия 8 для приоритетов, иерархий и обходов. **Go 1.22, стандартная библиотека**, самостоятельный модуль. Backend-приложения, PostgreSQL и папок before здесь нет.
+Продолжение занятий 7–8. **Go 1.22, только стандартная библиотека.** Репозиторий содержит полные реализации, комментарии, tests и исполняемые примеры. Лекция даёт обзор за 90 минут; пять дополнительных примеров оставлены для спокойного самостоятельного разбора. Список задач homework остаётся прежним.
 
-## Структура и запуск
+## Все примеры и весь код
 
-| Тема | Код | Команда |
+| Пример | Полная реализация | Команда |
 |---|---|---|
-| Binary min-heap, heapify, Push/Pop | internal/heap | make run-01_heap |
-| Priority Queue и container/heap | internal/priorityqueue | make run-02_priorityqueue |
-| Самостоятельный Heap Sort | internal/heapsort | make run-03_heapsort |
-| BST, высота, inorder/preorder/BFS | internal/bst | make run-04_bst |
-| Граф, visited, BFS/DFS, кратчайший путь | internal/graph | make run-05_graph |
-| Шесть пошаговых сцен | internal/demo | make run-06_visualizations |
-| Реальные измерения и отчёты | internal/benchmark, internal/benchreport | make bench-all |
+| Min-heap, heapify, Push/Pop | internal/heap/heap.go | make run-01_heap |
+| Priority Queue, stable tie | internal/priorityqueue/queue.go | make run-02_priorityqueue |
+| Heap Sort и max-sift-down | internal/heapsort/sort.go | make run-03_heapsort |
+| BST, Height и три обхода | internal/bst/tree.go | make run-04_bst |
+| BFS/DFS, shortest path | internal/graph/graph.go | make run-05_graph |
+| Шесть локальных визуализаций | internal/demo | make run-06_visualizations |
+| **Доп. Top K** | internal/heap/topk.go | make run-07_heap_topk |
+| **Доп. Delete BST** | internal/bst/delete.go | make run-08_bst_delete |
+| **Доп. Postorder** | internal/bst/postorder.go | make run-09_postorder |
+| **Доп. Компоненты** | internal/graph/components.go | make run-10_components |
+| **Доп. Явные кадры DFS** | internal/graph/dfs_iterative.go | make run-11_dfs_stack |
 
 ```sh
 make help
 make run-all
+make run-extra
+make source-heap
+make source-bst
+make source-graph
 make ci
-make bench-heap
-make bench-sort
-make bench-bst
-make bench-graph
-make bench-memory
-make bench-all BENCHTIME=100ms BENCHCOUNT=5 BENCHCPU=1
 ```
 
-Демонстрации печатают фактические результаты. Внутри измеряемых алгоритмов и benchmark нет отладочного Println. Структуры рассчитаны на последовательное использование. Общий доступ горутин требует синхронизации из занятия 6. Нулевые Min, Queue и Tree готовы к работе; Graph создаётся через New.
+**[Полный справочник алгоритмов с ожидаемым выводом](docs/algorithm-reference.md)** · **[Все Make-команды и параметры](docs/make-commands.md)**. Именованные run-команды теперь видны прямо в help. run-all показывает все 11 примеров; для визуализатора выводит краткий список сцен. Полные HTML/JSON сохраняются через visualizations-html/json.
+
+В core-пакетах нет отладочного вывода. Printf в cmd — намеренная демонстрация фактического результата. Структуры рассчитаны на последовательное использование; нулевые Min/Queue/Tree готовы к работе. Пакеты с backend, SQL, authentication и папки before не добавляются.
 
 ## Как читать
 
 Сначала [контракты, сложность и память](docs/structures.md), затем схема в [локальном просмотрщике](docs/visualizations.html), соответствующий метод Go и tests. После изменения контейнер с общим массивом/указателями не копируйте по значению. New heap копирует вход, Values и Neighbors возвращают независимые снимки.
 
+- [Полные алгоритмы и пять дополнений](docs/algorithm-reference.md).
+- [Полный каталог Make-команд](docs/make-commands.md).
 - [Сценарий на 90 минут](docs/live-coding-script.md).
 - [Преемственность 7 → 8 → 9 → 10](docs/continuity.md).
 - [Шаги визуализаций и команды](docs/visualizations.md), [JSON сцен](docs/visualizations-data.json).
